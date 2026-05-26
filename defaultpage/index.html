@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel TecInfo</title>
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f0f2f5;
+}
+
+.app-layout{
+display:flex;
+min-height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:220px;
+background:white;
+padding:20px;
+box-shadow:2px 0 10px rgba(0,0,0,.05);
+}
+
+.sidebar-logo{
+font-size:24px;
+font-weight:bold;
+color:#5b4fcf;
+
+padding-bottom:20px;
+border-bottom:1px solid #eee;
+
+margin-bottom:20px;
+}
+
+.nav-item{
+
+display:block;
+
+padding:12px;
+
+text-decoration:none;
+
+color:#444;
+
+border-radius:10px;
+
+margin-bottom:10px;
+
+transition:.3s;
+}
+
+.nav-item:hover{
+background:#eef0ff;
+color:#5b4fcf;
+}
+
+.active{
+background:#eef0ff;
+color:#5b4fcf;
+font-weight:bold;
+}
+
+/* CONTEÚDO */
+
+.main-wrapper{
+flex:1;
+display:flex;
+flex-direction:column;
+}
+
+.page-header{
+
+background:
+linear-gradient(
+to right,
+#1a2a6c,
+#2e6cb8
+);
+
+padding:25px;
+
+color:white;
+
+text-align:center;
+}
+
+.page-content{
+padding:40px;
+}
+
+.page-content h1{
+margin-bottom:15px;
+}
+
+.user-email{
+color:#666;
+margin-bottom:35px;
+}
+
+.cards-grid{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+}
+
+.card{
+
+display:flex;
+
+align-items:center;
+
+gap:20px;
+
+padding:25px;
+
+background:white;
+
+border-radius:15px;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,.08);
+
+transition:.4s;
+}
+
+.card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:
+0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.card-icon{
+
+font-size:35px;
+
+width:70px;
+height:70px;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+border-radius:50%;
+
+background:#eef0ff;
+}
+
+.card-body h3{
+
+margin-bottom:8px;
+
+color:#222;
+}
+
+.card-body p{
+color:#666;
+}
+
+.btn-import{
+
+margin-top:25px;
+
+padding:14px 20px;
+
+border:none;
+
+border-radius:10px;
+
+background:#5b4fcf;
+
+color:white;
+
+cursor:pointer;
+
+font-size:15px;
+
+transition:.3s;
+}
+
+.btn-import:hover{
+background:#4338ca;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+<div class="sidebar">
+
+<div class="sidebar-logo">
+TecInfo
+</div>
+
+<a class="nav-item active" href="#">
+Times
+</a>
+
+<a class="nav-item" href="#">
+Importações
+</a>
+
+</div>
+
+
+<div class="main-wrapper">
+
+<header class="page-header">
+
+<div class="topbar">
+
+<div>
+<h1>Bem-vindo(a), Admin 👋</h1>
+<p>Sistema de Gerenciamento — TecInfo 2026</p>
+</div>
+
+<div class="perfil">
+
+<div>
+<h4>Gabriel</h4>
+<small>Administrador</small>
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+<div class="page-content">
+
+<h1>
+Bem-vindo(a) ao seu painel, Admin!
+</h1>
+
+<p class="user-email">
+admin@email.com
+</p>
+
+<div class="cards-grid">
+
+<div class="card">
+
+<div class="card-icon">
+📥
+</div>
+
+<div class="card-body">
+
+<h3>
+Importações
+</h3>
+
+<p>
+Importe dados de alunos, professores e avaliadores para o sistema.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<div class="card-icon">
+👥
+</div>
+
+<div class="card-body">
+
+<h3>
+Gerenciamento de Times
+</h3>
+
+<p>
+Crie e edite informações dos times no sistema.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<button class="btn-import">
+Importar Dados
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
